@@ -1,0 +1,6 @@
+@SimulationAnimal_HostAddress = http://localhost:5149
+
+GET {{SimulationAnimal_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

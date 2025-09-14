@@ -1,0 +1,6 @@
+﻿services:
+  simulationanimal:
+    image: simulationanimal
+    build:
+      context: .
+      dockerfile: Dockerfile
